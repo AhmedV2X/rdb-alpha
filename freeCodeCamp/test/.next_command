@@ -1008,3 +1008,5 @@ cd ../
 find
 ls --color=auto
 mv ./website/ website-boilerplate
+find ./website-boilerplate/
+ls --color=auto ./website-boilerplate/
