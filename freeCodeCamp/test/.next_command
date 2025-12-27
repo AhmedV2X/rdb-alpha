@@ -900,3 +900,4 @@ tree
 find tree
 find
 cd ./client/
+mkdir assets
