@@ -157,3 +157,8 @@ touch index,html
 touch index.html
 touch style.css
 touch styles.css
+ls --color=auto
+rm -rf ./index,html
+rm -rf ./style.css
+ls --color=auto
+ls --color=auto
