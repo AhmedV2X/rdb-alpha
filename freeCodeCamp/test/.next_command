@@ -989,3 +989,4 @@ rm -help
 rm --help
 rm -r
 rm -r ./fonts/
+ls --color=auto
