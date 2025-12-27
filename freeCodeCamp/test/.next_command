@@ -146,3 +146,4 @@ cd ..
 __vsc_prompt_cmd_original
 cd ../../
 ls --color=auto -l
+clear
