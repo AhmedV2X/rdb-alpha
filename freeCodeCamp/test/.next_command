@@ -1007,3 +1007,4 @@ pwd
 cd ../
 find
 ls --color=auto
+mv ./website/ website-boilerplate
