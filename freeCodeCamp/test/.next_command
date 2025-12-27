@@ -962,3 +962,8 @@ find
 مس
 ls --color=auto
 mkdir ./client/assets/fonts
+touch ./client/assets/fonts/robot-bold-woff
+touch robot-bold-woff ./client/assets/fonts/
+touch roboto-bold-woff ./client/assets/fonts/
+touch roboto-bold.woff ./client/assets/fonts/
+touch ./client/assets/fonts/roboto-bold.woff
