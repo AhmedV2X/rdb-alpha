@@ -191,3 +191,4 @@ rm -rf ./codeAlly.svg
 ls --color=auto
 touch CodeRoad.svg
 touch freeCodeCamp.svg
+ls --color=auto -al
