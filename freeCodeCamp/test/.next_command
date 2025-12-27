@@ -930,3 +930,12 @@ find -name footer.jpeg
 mv ./images/footer.jpeg ./client/assets/images/
 find
 rmdir ./images/
+__vsc_prompt_cmd_original
+mv ./images/background.jpg ./client/assets/images/
+rmdir ./images/
+ls --color=auto
+mkdir
+mkdir images
+cd ./images/
+touch background.jpg
+rm background.jpg
