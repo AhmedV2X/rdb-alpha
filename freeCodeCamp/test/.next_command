@@ -162,3 +162,4 @@ rm -rf ./index,html
 rm -rf ./style.css
 ls --color=auto
 ls --color=auto
+touch index.js
