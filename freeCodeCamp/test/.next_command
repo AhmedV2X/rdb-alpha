@@ -127,3 +127,4 @@ more ./package.json
 cls
 clear
 ls --color=auto -l
+cd ./node_modules/
