@@ -910,3 +910,5 @@ cd ./website
 cd /website
 cd ../website
 cd ../../../
+clear
+cd images
