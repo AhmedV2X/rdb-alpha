@@ -186,3 +186,7 @@ touch menlo.font
 ls --color=auto
 touch codeAlly.svg
 touch CodeAlly.svg
+ls --color=auto
+rm -rf ./codeAlly.svg
+ls --color=auto
+touch CodeRoad.svg
