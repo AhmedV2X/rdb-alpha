@@ -916,3 +916,4 @@ ls --color=auto
 mv header.png ..
 ls --color=auto
 ls --color=auto
+cd ../
