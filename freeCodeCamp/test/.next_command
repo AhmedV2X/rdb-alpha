@@ -193,3 +193,4 @@ touch CodeRoad.svg
 touch freeCodeCamp.svg
 ls --color=auto -al
 mkdir images
+ls --color=auto
