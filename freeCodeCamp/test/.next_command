@@ -987,3 +987,5 @@ mkdir fonts
 ls --color=auto
 rm -help
 rm --help
+rm -r
+rm -r ./fonts/
