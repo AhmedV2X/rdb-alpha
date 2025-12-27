@@ -942,3 +942,5 @@ rm background.jpg
 cd ../
 rmdir ./images/
 ls --color=auto
+find
+mkdir ./client/assets/icons
