@@ -939,3 +939,5 @@ mkdir images
 cd ./images/
 touch background.jpg
 rm background.jpg
+cd ../
+rmdir ./images/
