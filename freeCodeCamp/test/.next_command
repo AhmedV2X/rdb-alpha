@@ -174,3 +174,5 @@ cd ./website/
 cd .
 touch background.jpg
 touch header.png
+touch footer.png
+touch footer.jpeg
