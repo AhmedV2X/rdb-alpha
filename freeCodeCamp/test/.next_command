@@ -217,3 +217,5 @@ ls --color=auto -l
 rm header.png ./footer.jpeg
 ls --color=auto
 rm ./footer.jpeg
+__vsc_prompt_cmd_original
+ls --color=auto
