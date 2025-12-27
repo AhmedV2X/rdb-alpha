@@ -944,3 +944,12 @@ rmdir ./images/
 ls --color=auto
 find
 mkdir ./client/assets/icons
+cd ./client/assets/
+ls --color=auto
+cd ..
+ls --color=auto
+cd ..
+find c
+find ./client/
+ls --color=auto
+mv ./CodeAlly.svg ./client/assets/icons/
