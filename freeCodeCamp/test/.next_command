@@ -912,3 +912,4 @@ cd ../website
 cd ../../../
 clear
 cd images
+ls --color=auto
