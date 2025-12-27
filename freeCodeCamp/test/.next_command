@@ -967,3 +967,10 @@ touch robot-bold-woff ./client/assets/fonts/
 touch roboto-bold-woff ./client/assets/fonts/
 touch roboto-bold.woff ./client/assets/fonts/
 touch ./client/assets/fonts/roboto-bold.woff
+cd ./client/assets/fonts/
+ls --color=auto
+rm ./robot-bold-woff
+ls --color=auto
+cd ../../
+cd ..
+touch ./client/assets/fonts/roboto-light.woff
