@@ -873,3 +873,16 @@ find
 mkdir client
 __vsc_prompt_cmd_original
 mkdir ./client/src
+mv ./index.html ./client/s
+mv ./index.html ./client/src/
+ls --color=auto
+cd ./client/
+ls --color=auto
+cd s
+more s
+rm s
+ls --color=auto
+cd ..
+touch index.html
+ls --color=auto
+mv index.html ./client/src/
