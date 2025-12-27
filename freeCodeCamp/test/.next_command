@@ -953,3 +953,6 @@ find c
 find ./client/
 ls --color=auto
 mv ./CodeAlly.svg ./client/assets/icons/
+find -tree
+find --tree
+find
