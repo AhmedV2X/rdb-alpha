@@ -134,3 +134,4 @@ cd has
 ls --color=auto -al
 more ./README.md
 ls --color=auto
+more ./LICENSE-MIT
