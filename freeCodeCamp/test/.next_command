@@ -194,3 +194,4 @@ touch freeCodeCamp.svg
 ls --color=auto -al
 mkdir images
 ls --color=auto
+cp ./background.jpg images/
