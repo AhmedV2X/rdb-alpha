@@ -1016,3 +1016,4 @@ copy --h
 cp --help
 cp -r ./website-boilerplate/ toms-website
 ls --color=auto
+find ./toms-website/
