@@ -206,3 +206,4 @@ __vsc_prompt_cmd_original
 ls --color=auto
 ls --color=auto
 cp ./header.png ./images/
+cp ./footer.jpeg images/
