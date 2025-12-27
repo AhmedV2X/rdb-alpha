@@ -978,3 +978,12 @@ find ./client/assets/fonts/
 touch ./client/assets/fonts/lato-bold.ttf
 touch ./client/assets/fonts/lato-light.ttf
 find
+ls --color=auto
+rm -rf ./fonts/
+ls --color=auto
+mkdir fonts
+rm -r
+mkdir fonts
+ls --color=auto
+rm -help
+rm --help
